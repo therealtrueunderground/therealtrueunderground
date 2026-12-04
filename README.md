@@ -1,7 +1,7 @@
 <!-- Banner -->
 
 <a href="https://talvnn.me">
-  <img src="snoopy_cozy_programmer_loop.gif" alt="Banner" width="100%">
+  <img src="snoopy_christmas_wallpapers.png" alt="Merry Christmas" width="100%">
 </a>
 
 <!-- About me -->
@@ -31,9 +31,7 @@
 <h2 align="center">🛠  Skills</h2>
 
 <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="c logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
+  <img src="https://skillicons.dev/icons?i=rust,python,arch,git,github,bash&theme=light" />
 </div>
 
 <!-- Most used languages -->
