@@ -1,7 +1,7 @@
 <!-- Banner -->
 
 <a href="https://talvnn.me">
-  <img src="snoopy_christmas_wallpapers.png" alt="Merry Christmas" width="100%">
+  <img src="snow-walk.webp" alt="Merry Christmas" width="100%">
 </a>
 
 <!-- About me -->
